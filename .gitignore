@@ -1,0 +1,15 @@
+# Logs and benchmark output
+logs/
+btst_metrics.txt
+btst_benchmarks.csv
+custom_urls.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
